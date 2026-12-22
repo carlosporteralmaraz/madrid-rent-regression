@@ -58,5 +58,6 @@ The goal is to predict monthly residential rental prices across 10 districts in 
 ├── final_rent_regression_model.R   # End-to-end EDA, preprocessing, CV, diagnostics & prediction
 ├── rent_regression_report.pdf      # Full 16-page technical report
 ├── plots/                          # (Generated upon running the script) EDA & diagnostic figures
+├── train_1.csv                     # Train dataset with 2000 flats
 └── README.md
 
